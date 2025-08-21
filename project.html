@@ -8,18 +8,20 @@
     <link rel="icon" href="" />
   </head>
   <body>
-    <header>
+    <header style="display: flex; align-items: center">
       <div>
-        <a href="#">logo</a>
+        <a href="#" style="text-decoration: none">logo</a>
       </div>
       <nav>
-        <ul>
-          <li><a href="#about">About Me</a></li>
-          <li><a href="#hobbies">Hobbies</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#travel">Travel</a></li>
-          <li><a href="#music">Music</a></li>
-          <li><a href="#contact">Contact</a></li>
+        <ul style="display: flex; gap: 20px; list-style-type: none">
+          <li><a href="#about" style="text-decoration: none">About Me</a></li>
+          <li><a href="#hobbies" style="text-decoration: none">Hobbies</a></li>
+          <li>
+            <a href="#education" style="text-decoration: none">Education</a>
+          </li>
+          <li><a href="#travel" style="text-decoration: none">Travel</a></li>
+          <li><a href="#music" style="text-decoration: none">Music</a></li>
+          <li><a href="#contact" style="text-decoration: none">Contact</a></li>
         </ul>
       </nav>
     </header>
@@ -38,7 +40,7 @@
           I love <em>coding</em>, <u>designing</u> websiites, and exploring
           <mark>new technologies</mark>.
         </p>
-        <img src="" alt="My Photo" height="200" width="200" />
+        <img src="/image.jpg" alt="My Photo" height="200" width="200" />
         <hr />
       </section>
       <section id="hobbies">
@@ -147,6 +149,7 @@
               required
             />
           </div>
+          <br />
           <div>
             <label for="gender">Gender :</label>
             <input type="radio" name="gender" id="male" value="male" /><label
@@ -164,12 +167,14 @@
               >Other</label
             >
           </div>
+          <br />
           <div>
             <label for="">Course Intrested</label>
             <input type="checkbox" name="" id="" /><label for="">HTML</label>
             <input type="checkbox" name="" id="" /><label for="">CSS</label>
             <input type="checkbox" name="" id="" /><label for="">JS</label>
           </div>
+          <br />
           <div>
             <label for="">Country</label>
             <select name="" id="">
@@ -178,11 +183,13 @@
               <option value="">Korea</option>
             </select>
           </div>
+          <br />
           <div>
             <label for="password">Password</label>
             <input type="password" name="password" id="password" />
           </div>
-          <input type="button" value="submit" />
+          <br />
+          <input type="submit" value="submit" />
           <input type="reset" value="Reset" />
         </form>
       </section>
